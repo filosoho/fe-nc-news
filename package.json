@@ -11,6 +11,9 @@
     "test": "jest",
     "start": "serve -s build"
   },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "axios": "^1.22.0",
     "date-fns": "^3.6.0",
